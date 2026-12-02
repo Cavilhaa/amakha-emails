@@ -153,7 +153,7 @@ def main():
                 fn = save_best(full.crop((HEADER_COLS[i], 0, HEADER_COLS[i + 1], hgt)), os.path.join(img_dir, f'{n:02d}-header-{i+1}'))
                 cells.append(dict(img=fn, w=HEADER_COLS[i + 1] - HEADER_COLS[i], alt=HEADER_LINKS[i][0], href=HEADER_LINKS[i][1]))
             spec['blocks'].append(dict(type='row', h=hgt, bg=bg_hex(full), cells=cells, role='header'))
-        elif b['kind'] == 'full' and p0['h'] in FOOTERS and abs(p0['y'] + p0['h'] - H) <= 4:
+        elif b['kind'] == 'full' and p0['h'] in FOOTERS and abs(p0['y'] + p0['h'] - H) <= 16:  # margem branca embaixo vai pro endereço
             f = FOOTERS[p0['h']]
             full = canvas(0, W, y0, y1, b['pieces'])
             off = p0['y'] - y0  # espaço extra acima do rodapé vai pro primeiro pedaço
