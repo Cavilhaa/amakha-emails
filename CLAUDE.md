@@ -35,6 +35,12 @@ O Cavilha manda: o .zip com as fatias + a arte completa (PNG) + o e-mail da clie
    e rode o `check_news.py` de novo (agora checa as imagens online). Commit/push do `corpo.html` final.
 6. Entregar ao Cavilha o `corpo.html` (como .txt para facilitar o copiar/colar) + o passo a passo do Connectif abaixo.
 
+## Limite do jsDelivr (dez/2026)
+O jsDelivr só serve repositório de até 50 MB. A pasta `ads/` (vídeos de Meta Ads) passou o repo de 100 MB e o jsDelivr
+começou a dar 403 nas imagens novas. Enquanto isso não for resolvido, monte o final com
+`https://raw.githubusercontent.com/Cavilhaa/amakha-emails/<SHA>/emails/<news>/img/` e confira que todas as imagens dão 200.
+Não suba vídeo/arquivo grande neste repo.
+
 ## Regras que já custaram retrabalho (não pule)
 - **Conferir cada vitrine na VTEX** (o `check_news.py` lista): preço "de/por", parcelas, estoque e a
   **inspiração** ("Inspirado por: X") contra o nome do produto no site. A arte da cliente já veio errada
