@@ -26,6 +26,7 @@ HEADER_LINKS = [('Lançamentos', '/lancamentos'), ('Perfumaria', '/perfume'), ('
 FOOTERS = {  # alturas conhecidas do rodapé padrão -> faixas verticais de cada parte
     643: dict(depto=(0, 180), benef=(180, 355), contato=(355, 490), social=(490, 570), end=(570, 643)),
     664: dict(depto=(0, 217), benef=(217, 392), contato=(392, 527), social=(527, 607), end=(607, 664)),
+    680: dict(depto=(0, 217), benef=(217, 392), contato=(392, 527), social=(527, 607), end=(607, 680)),  # 643 + 37px brancos em cima
 }
 DEPTO = [('Perfumaria', '/perfume'), ('Cabelo', '/produtos-para-cabelo'),
          ('Nutracêuticos', '/nutricional'), ('Corpo & Banho', '/produtos-para-corpo')]
