@@ -35,11 +35,15 @@ O Cavilha manda: o .zip com as fatias + a arte completa (PNG) + o e-mail da clie
    e rode o `check_news.py` de novo (agora checa as imagens online). Commit/push do `corpo.html` final.
 6. Entregar ao Cavilha o `corpo.html` (como .txt para facilitar o copiar/colar) + o passo a passo do Connectif abaixo.
 
-## Limite do jsDelivr (dez/2026)
-O jsDelivr só serve repositório de até 50 MB. A pasta `ads/` (vídeos de Meta Ads) passou o repo de 100 MB e o jsDelivr
-começou a dar 403 nas imagens novas. Enquanto isso não for resolvido, monte o final com
-`https://raw.githubusercontent.com/Cavilhaa/amakha-emails/<SHA>/emails/<news>/img/` e confira que todas as imagens dão 200.
-Não suba vídeo/arquivo grande neste repo.
+## Limite do jsDelivr (dez/2026) — usar o branch `cdn`
+O jsDelivr só serve pacote de até 50 MB, e o `main` passou disso (pasta `ads/` com vídeos). Não use raw.githubusercontent:
+no Gmail do iPhone as imagens apareceram embaralhadas (teaser 12.12, 10/12).
+Solução: o branch órfão `cdn` guarda só `emails/` e `img/` (sem html/json). A cada news nova:
+1. commit/push no `main` como sempre;
+2. copie `emails/<news>/img/` para um clone do branch `cdn`, commit e `git push origin cdn`;
+3. monte o final com `https://cdn.jsdelivr.net/gh/Cavilhaa/amakha-emails@<SHA-do-commit-no-cdn>/emails/<news>/img/`
+   e confira que todas as imagens dão 200 e são iguais às locais.
+Quando o `cdn` chegar perto de 50 MB, crie um branch `cdn2` só com as news novas.
 
 ## Regras que já custaram retrabalho (não pule)
 - **Conferir cada vitrine na VTEX** (o `check_news.py` lista): preço "de/por", parcelas, estoque e a
